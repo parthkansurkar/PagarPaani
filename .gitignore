@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# Database (Optional: जर तुला डेटाबेस अपलोड नको असेल तर हे ठेव)
+db.sqlite3
+
+# OS files
+.DS_Store
